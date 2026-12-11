@@ -51,6 +51,26 @@ Tag: role::hacker, purpose::hacker
 Author: hoa
 Name: AutoAllow
 
+Package: com.hoabeo.hbdevice
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: hoa <hoanguyencongvo@gmail.com>
+Installed-Size: 29836
+Pre-Depends: ellekit | mobilesubstrate
+Depends: ellekit | mobilesubstrate
+Conflicts: com.hoabeo.hbdevicesfr
+Replaces: com.hoabeo.hbdevicesfr
+Filename: debs/com.hoabeo.hbdevice-v5v-rootless-nodeps_0.1.0_iphoneos-arm64.deb
+Size: 12514918
+MD5sum: 0895e704ccb7f6f1883ab8202ad0807f
+SHA1: ea325e9be4a30762a9d8d1dfaa2f161d1729f385
+SHA256: 96a127b7f707d0646d88961758ab42feacbebf551513097f51d40ddaaf1d59c0
+Section: Tweaks
+Priority: optional
+Description: HBDevice
+Author: hoa <hoanguyencongvo@gmail.com>
+Name: HBDevice
+
 Package: com.hoabeo.hbtouch
 Version: 0.2.0
 Architecture: iphoneos-arm64
